@@ -1,3 +1,4 @@
+// You are given an integer array, you need to find the unique elements in the array. The unique elements are the elements that appear only once in the array.
 #include <iostream>
 using namespace std;
 

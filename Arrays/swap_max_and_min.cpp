@@ -1,3 +1,5 @@
+// You are given an integer array, you need to swap the maximum and minimum elements in the array. The maximum element is the largest element in the array, and the minimum element is the smallest element in the array. After swapping, you need to print the modified array.
+
 #include <iostream>
 #include <climits>
 using namespace std;

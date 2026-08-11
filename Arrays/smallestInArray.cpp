@@ -1,3 +1,4 @@
+// You are given an integer array, you need to find the smallest element in the array. The smallest element is the element with the lowest value in the array. After finding the smallest element, you need to print it.
 #include <iostream>
 #include <climits>
 using namespace std;

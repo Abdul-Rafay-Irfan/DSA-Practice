@@ -1,3 +1,5 @@
+// You are given an integer array, you need to find the largest element in the array. The largest element is the element with the highest value in the array. After finding the largest element, you need to print it along with its index in the array.
+
 #include <iostream>
 #include <climits>
 using namespace std;

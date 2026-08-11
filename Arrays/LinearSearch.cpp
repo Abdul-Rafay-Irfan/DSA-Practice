@@ -1,3 +1,5 @@
+// You are given an integer array and a target value, you need to find the index of the target value in the array using linear search. Linear search is a simple search algorithm that checks each element of the array one by one until it finds the target value or reaches the end of the array. If the target value is found, you need to print its index; otherwise, you need to print -1.
+
 #include <iostream>
 using namespace std;
 

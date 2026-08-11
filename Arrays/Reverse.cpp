@@ -1,3 +1,5 @@
+// You are given an integer array, you need to reverse the elements of the array. The reverse of an array is a new array that contains the elements of the original array in the opposite order. After reversing, you need to print the modified array.
+
 #include <iostream>
 using namespace std;
 

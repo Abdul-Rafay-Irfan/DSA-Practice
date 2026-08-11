@@ -1,3 +1,5 @@
+// You are given two integer arrays, you need to find the intersection of these two arrays. The intersection of two arrays is a new array that contains all the elements that are present in both arrays.  
+ 
 #include <iostream>
 using namespace std;
 void Intersection(int arr1[], int arr2[], int size1, int size2)

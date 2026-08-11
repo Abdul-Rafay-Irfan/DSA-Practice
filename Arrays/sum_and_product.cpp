@@ -1,3 +1,5 @@
+// You are given an integer array, you need to find the sum and product of all the elements in the array. The sum is the total of all the elements in the array, and the product is the result of multiplying all the elements in the array together.
+
 #include <iostream>
 using namespace std;
 int Sum(int arr[], int size)
