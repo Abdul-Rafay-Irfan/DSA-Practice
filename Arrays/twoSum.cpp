@@ -2,47 +2,100 @@
 #include <iostream>
 #include <vector>
 using namespace std;
-vector<int> twoSum(vector<int> &nums, int target)
+
+// ----------------------------------------BF----------------------------------------------
+
+vector<int> pairSum(vector<int> &nums, int target)
 {
     int n = nums.size();
-    for (int i = 0; i < n - 1; i++)
+    vector<int> ans;
+    for (int i = 0; i < n; i++)
     {
         for (int j = i + 1; j < n; j++)
         {
             if (nums[i] + nums[j] == target)
             {
-                return {i, j};
+                ans.push_back(i);
+                ans.push_back(j);
             }
         }
     }
-    return {};
+    return ans;
 }
 int main()
 {
     int n;
-    cout << "Enter the size of the array: ";
+    cout << "Enter size: ";
     cin >> n;
 
     vector<int> nums(n);
-    cout << "Enter the elements of the array: ";
     for (int i = 0; i < n; i++)
     {
+        cout << "Enter element " << i + 1 << ": ";
         cin >> nums[i];
     }
-
     int target;
-    cout << "Enter the target value: ";
+    cout << "Enter target: ";
     cin >> target;
-
-    vector<int> result = twoSum(nums, target);
-    if (!result.empty())
+    vector<int> ans = pairSum(nums, target);
+    if (!ans.empty())
     {
-        cout << "Indices of the two numbers that add up to " << target << ": " << result[0] << ", " << result[1] << endl;
+        cout << "Indexes whose elements add up to target are: " << ans[0] << " and " << ans[1] << endl;
     }
     else
     {
-        cout << "No two numbers found that add up to " << target << endl;
+        cout << "No index's element add up to the target!" << endl;
     }
+}
 
-    return 0;
+// -----------------     OPTIMIZED BF        --------------------------------
+
+vector<int> pairSum(vector<int> &nums, int target)
+{
+    int i = 0;
+    int j = nums.size() - 1;
+    vector<int> ans;
+    while (i < j)
+    {
+        int ps = nums[i] + nums[j];
+        if (ps < target)
+        {
+            i++;
+        }
+        else if (ps > target)
+        {
+            j--;
+        }
+        else if (ps == target)
+        {
+            ans.push_back(i);
+            ans.push_back(j);
+            return ans;
+        }
+    }
+}
+int main()
+{
+    int n;
+    cout << "Enter size: ";
+    cin >> n;
+
+    vector<int> nums(n);
+    for (int i = 0; i < n; i++)
+    {
+        cout << "Enter element " << i + 1 << ": ";
+        cin >> nums[i];
+    }
+    int target;
+    cout << "Enter target: ";
+    cin >> target;
+    vector<int> ans = pairSum(nums, target);
+    if (!ans.empty())
+    {
+        cout << "Indexes whose elements add up to target are: " << ans[0] << " and " << ans[1] << endl;
+    }
+    else
+    {
+        cout << "No index's element add up to the target!" << endl;
+    }
 }

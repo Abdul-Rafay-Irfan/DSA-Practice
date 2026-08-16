@@ -2,7 +2,7 @@
 
 Tracking my Data Structures & Algorithms practice.
 
-## Arrays (11 problems solved)
+## Arrays (15 problems solved)
 - Linear Search
 - Largest / Smallest in Array
 - Reverse Array
@@ -13,8 +13,12 @@ Tracking my Data Structures & Algorithms practice.
 - Kadane's Algorithm / Max Sub Array Sum
 - Single Number in Array
 - Two Sum 
+- Buy and Sell Stock problem
+- Majority Element in Array
+- Power (x^n)
+- Container With Most Water
 
 ## Progress
 | Topic  | Problems Solved | Status |
 |--------|----------------|--------|
-| Arrays | 11              | 🟡 In Progress |
+| Arrays | 15             | 🟡 In Progress |
