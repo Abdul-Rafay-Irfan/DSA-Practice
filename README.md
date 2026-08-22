@@ -2,7 +2,7 @@
 
 Tracking my Data Structures & Algorithms practice.
 
-## Arrays (15 problems solved)
+## Arrays (16 problems solved)
 - Linear Search
 - Largest / Smallest in Array
 - Reverse Array
@@ -17,8 +17,9 @@ Tracking my Data Structures & Algorithms practice.
 - Majority Element in Array
 - Power (x^n)
 - Container With Most Water
+- Product of array except itself
 
 ## Progress
 | Topic  | Problems Solved | Status |
 |--------|----------------|--------|
-| Arrays | 15             | 🟡 In Progress |
+| Arrays | 16             | 🟡 In Progress |
