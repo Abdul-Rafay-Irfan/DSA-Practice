@@ -2,7 +2,7 @@
 
 Tracking my Data Structures & Algorithms practice.
 
-## Arrays (16 problems solved)
+## Arrays, Strings & Hashmaps (17 problems solved)
 - Linear Search
 - Largest / Smallest in Array
 - Reverse Array
@@ -18,8 +18,9 @@ Tracking my Data Structures & Algorithms practice.
 - Power (x^n)
 - Container With Most Water
 - Product of array except itself
+- Reverse characters in a string
 
 ## Progress
 | Topic  | Problems Solved | Status |
 |--------|----------------|--------|
-| Arrays | 16             | 🟡 In Progress |
+| Arrays | 17             | 🟡 In Progress |
