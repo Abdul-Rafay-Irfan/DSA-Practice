@@ -19,8 +19,9 @@ Tracking my Data Structures & Algorithms practice.
 - Container With Most Water
 - Product of array except itself
 - Reverse characters in a string
+- Valid Anagram
 
 ## Progress
 | Topic  | Problems Solved | Status |
 |--------|----------------|--------|
-| Arrays | 17             | 🟡 In Progress |
+| Arrays,Strings & Hashmaps| 18            | 🟡 In Progress |
