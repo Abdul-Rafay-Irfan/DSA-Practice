@@ -2,7 +2,7 @@
 
 Tracking my Data Structures & Algorithms practice.
 
-## Arrays, Strings & Hashmaps (21 problems solved)
+## Arrays, Strings & Hashmaps (22 problems solved)
 - Linear Search
 - Largest / Smallest in Array
 - Reverse Array
@@ -23,8 +23,9 @@ Tracking my Data Structures & Algorithms practice.
 - Contains Duplicates
 - Move Zeros
 - Remove duplicates from a sorted array
+- Valid Palindrome
 
 ## Progress
 | Topic  | Problems Solved | Status |
 |--------|----------------|--------|
-| Arrays,Strings & Hashmaps| 21            | 🟡 In Progress |
+| Arrays,Strings & Hashmaps| 22            | 🟡 In Progress |
