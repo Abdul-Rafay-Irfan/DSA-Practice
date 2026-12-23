@@ -2,7 +2,7 @@
 
 Tracking my Data Structures & Algorithms practice.
 
-## Arrays, Strings & Hashmaps (17 problems solved)
+## Arrays, Strings & Hashmaps (21 problems solved)
 - Linear Search
 - Largest / Smallest in Array
 - Reverse Array
@@ -20,8 +20,11 @@ Tracking my Data Structures & Algorithms practice.
 - Product of array except itself
 - Reverse characters in a string
 - Valid Anagram
+- Contains Duplicates
+- Move Zeros
+- Remove duplicates from a sorted array
 
 ## Progress
 | Topic  | Problems Solved | Status |
 |--------|----------------|--------|
-| Arrays,Strings & Hashmaps| 18            | 🟡 In Progress |
+| Arrays,Strings & Hashmaps| 21            | 🟡 In Progress |
