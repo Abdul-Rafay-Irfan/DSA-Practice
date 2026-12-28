@@ -2,7 +2,7 @@
 
 Tracking my Data Structures & Algorithms practice.
 
-## Arrays, Strings & Hashmaps (24 problems solved)
+## Arrays, Strings & Hashmaps (25 problems solved)
 - Linear Search
 - Largest / Smallest in Array
 - Reverse Array
@@ -26,8 +26,9 @@ Tracking my Data Structures & Algorithms practice.
 - Valid Palindrome
 - Merge two sorted arrays
 - Longest Common Prefix
+- First unique character in a string
 
 ## Progress
 | Topic  | Problems Solved | Status |
 |--------|----------------|--------|
-| Arrays,Strings & Hashmaps| 24            | 🟡 In Progress |
+| Arrays,Strings & Hashmaps| 25            | 🟡 In Progress |
