@@ -28,7 +28,11 @@ Tracking my Data Structures & Algorithms practice.
 - Longest Common Prefix
 - First unique character in a string
 
+## Stack & Queue (1 problem solved)
+- Valid Paranthesis
+
 ## Progress
 | Topic  | Problems Solved | Status |
 |--------|----------------|--------|
 | Arrays,Strings & Hashmaps| 25            | 🟡 In Progress |
+| Stack & Queue            | 1             | 🟡 In Progress |
