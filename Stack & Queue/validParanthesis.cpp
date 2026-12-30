@@ -1,3 +1,4 @@
+// This program checks if the given string of parentheses is valid or not using stack data structure.
 #include <iostream>
 #include <stack>
 #include <string>
