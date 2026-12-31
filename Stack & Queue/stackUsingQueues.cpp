@@ -1,3 +1,4 @@
+// C++ program to implement a stack using two queues
 #include <iostream>
 #include <queue>
 
