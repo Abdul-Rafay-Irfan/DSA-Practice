@@ -28,11 +28,12 @@ Tracking my Data Structures & Algorithms practice.
 - Longest Common Prefix
 - First unique character in a string
 
-## Stack & Queue (1 problem solved)
+## Stack & Queue (2 problems solved)
 - Valid Paranthesis
+- Implement stack using two queues
 
 ## Progress
 | Topic  | Problems Solved | Status |
 |--------|----------------|--------|
 | Arrays,Strings & Hashmaps| 25            | 🟡 In Progress |
-| Stack & Queue            | 1             | 🟡 In Progress |
+| Stack & Queue            | 2             | 🟡 In Progress |
