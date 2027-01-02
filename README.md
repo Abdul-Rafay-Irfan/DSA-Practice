@@ -35,8 +35,11 @@ Tracking my Data Structures & Algorithms practice.
 - Min Stack
 - Next greater element
 
+## Linked list (1 problem solved)
+
 ## Progress
 | Topic  | Problems Solved | Status |
 |--------|----------------|--------|
 | Arrays,Strings & Hashmaps| 25            | 🟡 In Progress |
 | Stack & Queue            | 5             | 🟡 In Progress |
+| Linked list              | 1             | 🟡 In Progress |
