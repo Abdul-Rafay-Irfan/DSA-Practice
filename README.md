@@ -36,6 +36,7 @@ Tracking my Data Structures & Algorithms practice.
 - Next greater element
 
 ## Linked list (1 problem solved)
+- Reverse a linked list
 
 ## Progress
 | Topic  | Problems Solved | Status |
